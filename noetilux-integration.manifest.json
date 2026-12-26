@@ -1,0 +1,111 @@
+{
+  "contract": "FL_R01_B_INTEGRATION_CONTRACT",
+  "projectId": "FL-D01",
+  "workPackage": "FL-R01-B / FL-D01",
+  "brand": "Forma Atelier",
+  "tagline": "Spaces shaped by intention.",
+  "industry": "Architecture and Interior Design",
+  "projectType": "Original Concept Demonstration \u2014 Not a Client Commission",
+  "attribution": "Designed and developed by NOETILUX AI.",
+  "additionalRecurringExpenditureINR": 0,
+  "description": "Independent luxury architecture and interior design demonstration showcasing cinematic editorial typography, six fictional architectural monographs, category filtering with keyboard-accessible lightbox, live multi-surface material exploration, a procedural Three.js 3D architectural pavilion with exploded structural layers and 2D fallback, an animated six-stage design process timeline, three original editorial essays, and a local-only consultation brief studio.",
+  "functionalRoutes": [
+    "/",
+    "/studio",
+    "/projects",
+    "/projects/the-courtyard-residence",
+    "/projects/terra-house",
+    "/projects/the-urban-loft",
+    "/projects/stillwater-retreat",
+    "/projects/meridian-workspace",
+    "/projects/the-ivory-residence",
+    "/services",
+    "/process",
+    "/materials",
+    "/journal",
+    "/journal/designing-spaces-around-natural-light",
+    "/journal/the-role-of-materials-in-timeless-interiors",
+    "/journal/balancing-functionality-and-architectural-aesthetics",
+    "/contact",
+    "/privacy"
+  ],
+  "implementedFeatures": [
+    "Homepage interactive pavilion, four cameras, zoom controls, layer separation, three material palettes and local brief transfer",
+    "Six-project cinematic selector with swipe navigation, animated wipes, desktop and mobile thumbnails, and an interactive four-point material tour",
+    "Original geometric FA architectural monogram SVG",
+    "Six original fictional architectural projects with detailed monograph pages, elevation/section plates, and spatial zoning diagrams",
+    "Interactive project gallery with Residential, Commercial, Hospitality, and Interior Design filters plus keyboard-accessible full-screen lightbox",
+    "Interactive 8-material explorer driving a live multi-surface interior perspective composition and daylight lighting modes",
+    "Procedural Three.js 3D architectural pavilion massing model with exploded layers slider, damped camera presets, software-WebGL guard, offscreen suspension, reduced-motion mode, and 2D axonometric fallback",
+    "Six architectural service presentations with honest non-licensure disclosure",
+    "Six-stage scroll-linked editorial design process timeline",
+    "Three original architectural journal essays with custom vector diagrams",
+    "Validated local-only consultation brief studio with preview, edit, copy, and .txt export plus separate NOETILUX AI website-development inquiry CTA",
+    "Global reduced-motion detection and manual user toggle",
+    "Image-led interior pages, expandable service scopes and interactive homepage design stages",
+    "Local style and material inspiration board in consultation form",
+    "Directional scroll reveals and animated elevation linework",
+    "Material UI controls and scroll progress indicator"
+  ],
+  "technologyStack": {
+    "framework": "React 19 + TypeScript + Vite 8",
+    "styling": "Tailwind CSS v4",
+    "motion": "motion (Framer Motion)",
+    "spatial3D": "Three.js (OrbitControls, RoomEnvironment, procedural PBR CanvasTextures)",
+    "icons": "lucide-react",
+    "testing": "Vitest",
+    "components": "Material UI 7 and Emotion"
+  },
+  "buildInstructions": [
+    "npm install",
+    "npm run lint",
+    "npm test",
+    "npm run build"
+  ],
+  "independentPreviewInstructions": [
+    "npm install",
+    "npm run build",
+    "npm run preview"
+  ],
+  "testResults": {
+    "build": "PASS",
+    "typeCheck": "PASS",
+    "unitTests": "PASS (5/5)",
+    "securityTests": "PASS (13/13)",
+    "dependencyAudit": "Not run",
+    "browserTests": "Chromium desktop and mobile viewport checks, 3D and WebGL-disabled fallback, palette transfer to brief",
+    "responsiveTests": "Chromium 1440x900 and 390x844",
+    "lighthouse": "Not run"
+  },
+  "screenshots": {
+    "status": "Internal checks only"
+  },
+  "assetProvenance": {
+    "generatedImages": [
+      "/src/assets/images/terra_house_villa_1797014456869.webp",
+      "/src/assets/images/urban_loft_interior_1797014458388.webp",
+      "/src/assets/images/salon.webp",
+      "/src/assets/images/stillwater_retreat_pavilion_1797014459099.webp",
+      "/src/assets/images/meridian_workspace_atrium_1797014459405.webp",
+      "/src/assets/images/courtyard_residence_hero_1797014456751.webp",
+      "/src/assets/images/model.webp",
+      "/src/assets/images/stone.webp",
+      "/src/assets/images/dusk.webp",
+      "/src/assets/images/ivory_residence_salon_1797014460766.webp"
+    ],
+    "vectorAndProceduralAssets": "100% original authored SVG diagrams, FA monogram, and procedural Canvas2D WebGL textures",
+    "fonts": [
+      "Cormorant Garamond (SIL OFL 1.1)",
+      "Manrope (SIL OFL 1.1)"
+    ],
+    "commercialUseVerificationStatus": "PENDING_OWNER_SIGNOFF_RELEASE_BLOCKER"
+  },
+  "knownLimitations": [
+    "Review contact channels and image permissions before launch.",
+    "WebGL depends on client hardware.",
+    "Concept brief is local only."
+  ],
+  "deploymentStatus": "NOT_DEPLOYED_LOCAL_PREVIEW_ONLY",
+  "verifiedDemoUrl": null,
+  "version": "5.1.0"
+}
